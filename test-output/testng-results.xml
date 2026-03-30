@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-07T11:06:15 IST" name="Suite" finished-at="2026-02-07T11:06:27 IST" duration-ms="12124">
+    <groups>
+    </groups>
+    <test started-at="2026-02-07T11:06:15 IST" name="EdgeTest" finished-at="2026-02-07T11:06:24 IST" duration-ms="8580">
+      <class name="CrossBrowserTesting.TestNgCrossBowser">
+        <test-method is-config="true" signature="BrowserInitialize(java.lang.String)[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@7ee8290b]" started-at="2026-02-07T11:06:15 IST" name="BrowserInitialize" finished-at="2026-02-07T11:06:18 IST" duration-ms="2447" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserInitialize -->
+        <test-method signature="VerifyTitle()[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@7ee8290b]" started-at="2026-02-07T11:06:18 IST" name="VerifyTitle" finished-at="2026-02-07T11:06:24 IST" duration-ms="5767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@7ee8290b]" started-at="2026-02-07T11:06:24 IST" name="tearDown" finished-at="2026-02-07T11:06:24 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- CrossBrowserTesting.TestNgCrossBowser -->
+    </test> <!-- EdgeTest -->
+    <test started-at="2026-02-07T11:06:15 IST" name="ChromeTest" finished-at="2026-02-07T11:06:25 IST" duration-ms="9624">
+      <class name="CrossBrowserTesting.TestNgCrossBowser">
+        <test-method is-config="true" signature="BrowserInitialize(java.lang.String)[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@2925bf5b]" started-at="2026-02-07T11:06:15 IST" name="BrowserInitialize" finished-at="2026-02-07T11:06:18 IST" duration-ms="2912" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserInitialize -->
+        <test-method signature="VerifyTitle()[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@2925bf5b]" started-at="2026-02-07T11:06:18 IST" name="VerifyTitle" finished-at="2026-02-07T11:06:25 IST" duration-ms="6427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@2925bf5b]" started-at="2026-02-07T11:06:25 IST" name="tearDown" finished-at="2026-02-07T11:06:25 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- CrossBrowserTesting.TestNgCrossBowser -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-02-07T11:06:15 IST" name="FirefoxTest" finished-at="2026-02-07T11:06:27 IST" duration-ms="12124">
+      <class name="CrossBrowserTesting.TestNgCrossBowser">
+        <test-method is-config="true" signature="BrowserInitialize(java.lang.String)[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@4c39bec8]" started-at="2026-02-07T11:06:15 IST" name="BrowserInitialize" finished-at="2026-02-07T11:06:22 IST" duration-ms="6295" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserInitialize -->
+        <test-method signature="VerifyTitle()[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@4c39bec8]" started-at="2026-02-07T11:06:22 IST" name="VerifyTitle" finished-at="2026-02-07T11:06:26 IST" duration-ms="4549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:CrossBrowserTesting.TestNgCrossBowser@4c39bec8]" started-at="2026-02-07T11:06:26 IST" name="tearDown" finished-at="2026-02-07T11:06:27 IST" duration-ms="1259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- CrossBrowserTesting.TestNgCrossBowser -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- Suite -->
+</testng-results>
