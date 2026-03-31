@@ -18,6 +18,9 @@ public class GetTitle {
 		  String actual = "Demo Web Shop";
 		  Assert.assertEquals(title, actual);
 		  System.out.println("success");
+		  
+		  String curl = driver.getCurrentUrl();
+		  System.out.println(curl);
 
 	}
 
